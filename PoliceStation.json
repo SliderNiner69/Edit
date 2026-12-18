@@ -1,0 +1,2388 @@
+{
+    "Objects": [
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10841.4228515625,
+                186.05209350585938,
+                10654.525390625
+            ],
+            "ypr": [
+                -35.999412536621097,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10849.50390625,
+                186.05209350585938,
+                10660.3896484375
+            ],
+            "ypr": [
+                -35.999412536621097,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999993443489075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10857.5810546875,
+                186.05209350585938,
+                10666.259765625
+            ],
+            "ypr": [
+                -35.999412536621097,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10865.6416015625,
+                186.05209350585938,
+                10672.1123046875
+            ],
+            "ypr": [
+                -35.999412536621097,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991655349731,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10873.705078125,
+                186.05209350585938,
+                10677.9716796875
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991059303284,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10881.783203125,
+                186.05209350585938,
+                10683.837890625
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999990463256836,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10889.12890625,
+                185.13014221191407,
+                10689.1875
+            ],
+            "ypr": [
+                -35.99953079223633,
+                0.0,
+                11.486686706542969
+            ],
+            "scale": 0.9999834299087524,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10897.0107421875,
+                183.14700317382813,
+                10694.90625
+            ],
+            "ypr": [
+                -35.99953079223633,
+                0.0,
+                11.486684799194336
+            ],
+            "scale": 0.9999833703041077,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10904.8974609375,
+                181.16409301757813,
+                10700.638671875
+            ],
+            "ypr": [
+                -35.99953079223633,
+                0.0,
+                11.486684799194336
+            ],
+            "scale": 0.9999833106994629,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10875.93359375,
+                186.05209350585938,
+                10691.8955078125
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10870.068359375,
+                186.05209350585938,
+                10699.970703125
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999988675117493,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10864.2060546875,
+                186.05209350585938,
+                10708.0341796875
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10858.341796875,
+                186.05209350585938,
+                10716.1064453125
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999986290931702,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10852.470703125,
+                186.05209350585938,
+                10724.1826171875
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999985694885254,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10846.611328125,
+                186.05209350585938,
+                10732.248046875
+            ],
+            "ypr": [
+                -35.99940490722656,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999984502792358,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10867.8388671875,
+                186.05209350585938,
+                10686.0478515625
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999990463256836,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10861.986328125,
+                186.05209350585938,
+                10694.0986328125
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10856.1162109375,
+                186.05209350585938,
+                10702.181640625
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999988675117493,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10850.2568359375,
+                186.05209350585938,
+                10710.25
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10844.3974609375,
+                186.05209350585938,
+                10718.3134765625
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999986290931702,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10838.54296875,
+                186.05209350585938,
+                10726.3740234375
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999985694885254,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10859.7666015625,
+                186.05209350585938,
+                10680.1982421875
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991059303284,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10853.904296875,
+                186.05209350585938,
+                10688.2763671875
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999990463256836,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10848.029296875,
+                186.05209350585938,
+                10696.36328125
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10842.1796875,
+                186.05209350585938,
+                10704.4189453125
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999988675117493,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10836.314453125,
+                186.05209350585938,
+                10712.490234375
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10830.494140625,
+                186.05209350585938,
+                10720.5029296875
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999986290931702,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10851.73828125,
+                186.05209350585938,
+                10674.306640625
+            ],
+            "ypr": [
+                -35.999412536621097,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991655349731,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10845.876953125,
+                186.05209350585938,
+                10682.3740234375
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991059303284,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10840.0126953125,
+                186.05209350585938,
+                10690.4443359375
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999990463256836,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10834.1533203125,
+                186.05209350585938,
+                10698.51171875
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10828.2783203125,
+                186.05209350585938,
+                10706.59375
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999988675117493,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10822.435546875,
+                186.05209350585938,
+                10714.6396484375
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999987483024597,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10843.6435546875,
+                186.05209350585938,
+                10668.455078125
+            ],
+            "ypr": [
+                -35.999412536621097,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10835.5712890625,
+                186.05209350585938,
+                10662.5810546875
+            ],
+            "ypr": [
+                -35.999412536621097,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999993443489075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10837.787109375,
+                186.05209350585938,
+                10676.51953125
+            ],
+            "ypr": [
+                -35.999412536621097,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991655349731,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10829.7109375,
+                186.05209350585938,
+                10670.6474609375
+            ],
+            "ypr": [
+                -35.999412536621097,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10831.9345703125,
+                186.05209350585938,
+                10684.5712890625
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991059303284,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10823.8603515625,
+                186.05209350585938,
+                10678.7080078125
+            ],
+            "ypr": [
+                -35.999412536621097,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991655349731,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10826.0771484375,
+                186.05209350585938,
+                10692.6337890625
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999990463256836,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10817.9990234375,
+                186.05209350585938,
+                10686.7763671875
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991059303284,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10820.21875,
+                186.05209350585938,
+                10700.697265625
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10812.1416015625,
+                186.05209350585938,
+                10694.8486328125
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999990463256836,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10814.3916015625,
+                186.05209350585938,
+                10708.71875
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999988675117493,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10806.3212890625,
+                186.05209350585938,
+                10702.8642578125
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.999998927116394,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_PoliceStation_Large_Takistan",
+            "pos": [
+                10851.2060546875,
+                191.0206298828125,
+                10708.798828125
+            ],
+            "ypr": [
+                -125.99909973144531,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Garage_Row_Small",
+            "pos": [
+                10809.0673828125,
+                191.00238037109376,
+                10701.611328125
+            ],
+            "ypr": [
+                54.0020751953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999998211860657,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence_Gate",
+            "pos": [
+                10885.2880859375,
+                190.9213409423828,
+                10686.833984375
+            ],
+            "ypr": [
+                54.001617431640628,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10884.8056640625,
+                190.98947143554688,
+                10680.849609375
+            ],
+            "ypr": [
+                -35.99955749511719,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10878.5146484375,
+                190.989013671875,
+                10676.279296875
+            ],
+            "ypr": [
+                -35.99955749511719,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10872.228515625,
+                190.989013671875,
+                10671.7138671875
+            ],
+            "ypr": [
+                -35.99955749511719,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10865.9609375,
+                190.989013671875,
+                10667.162109375
+            ],
+            "ypr": [
+                -35.99955749511719,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10859.6875,
+                190.989013671875,
+                10662.6025390625
+            ],
+            "ypr": [
+                -35.99955749511719,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10853.423828125,
+                190.989013671875,
+                10658.048828125
+            ],
+            "ypr": [
+                -35.99955749511719,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10847.1552734375,
+                190.989013671875,
+                10653.4970703125
+            ],
+            "ypr": [
+                -35.99955749511719,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10843.1376953125,
+                190.989013671875,
+                10650.5791015625
+            ],
+            "ypr": [
+                -35.99955749511719,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10838.3154296875,
+                190.97000122070313,
+                10651.388671875
+            ],
+            "ypr": [
+                54.0001220703125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10833.7578125,
+                190.97000122070313,
+                10657.6650390625
+            ],
+            "ypr": [
+                54.0001220703125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10829.1923828125,
+                190.97000122070313,
+                10663.9453125
+            ],
+            "ypr": [
+                54.000118255615237,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10824.626953125,
+                190.97000122070313,
+                10670.2294921875
+            ],
+            "ypr": [
+                54.0001220703125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10820.0751953125,
+                190.97000122070313,
+                10676.498046875
+            ],
+            "ypr": [
+                54.000118255615237,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10815.5283203125,
+                190.97000122070313,
+                10682.7587890625
+            ],
+            "ypr": [
+                54.000118255615237,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999993443489075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10810.9609375,
+                190.97000122070313,
+                10689.046875
+            ],
+            "ypr": [
+                54.0001220703125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Garage_Row_Small",
+            "pos": [
+                10818.11328125,
+                191.00238037109376,
+                10689.158203125
+            ],
+            "ypr": [
+                54.0020751953125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10806.3857421875,
+                190.97000122070313,
+                10695.337890625
+            ],
+            "ypr": [
+                54.0001220703125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991655349731,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10802.0771484375,
+                190.97000122070313,
+                10701.2763671875
+            ],
+            "ypr": [
+                54.0001220703125,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999991059303284,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10802.8408203125,
+                190.9695587158203,
+                10706.0986328125
+            ],
+            "ypr": [
+                144.0002899169922,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999998211860657,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10809.126953125,
+                190.96957397460938,
+                10710.6669921875
+            ],
+            "ypr": [
+                144.0002899169922,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10815.388671875,
+                190.96957397460938,
+                10715.2109375
+            ],
+            "ypr": [
+                144.0002899169922,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10821.67578125,
+                190.96957397460938,
+                10719.78515625
+            ],
+            "ypr": [
+                144.0002899169922,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10827.93359375,
+                190.96957397460938,
+                10724.3388671875
+            ],
+            "ypr": [
+                144.0002899169922,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10834.193359375,
+                190.96957397460938,
+                10728.888671875
+            ],
+            "ypr": [
+                144.0002899169922,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10840.458984375,
+                190.96957397460938,
+                10733.4365234375
+            ],
+            "ypr": [
+                144.0002899169922,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999993443489075,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10849.654296875,
+                190.95455932617188,
+                10735.8232421875
+            ],
+            "ypr": [
+                -125.9983139038086,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10844.8427734375,
+                190.96957397460938,
+                10736.6162109375
+            ],
+            "ypr": [
+                144.0002899169922,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999992847442627,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10854.201171875,
+                190.95455932617188,
+                10729.5673828125
+            ],
+            "ypr": [
+                -125.9983139038086,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc2_3",
+            "pos": [
+                10887.3564453125,
+                190.39132690429688,
+                10683.94140625
+            ],
+            "ypr": [
+                54.000465393066409,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc2_3",
+            "pos": [
+                10883.240234375,
+                190.3841552734375,
+                10689.6083984375
+            ],
+            "ypr": [
+                54.000465393066409,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Gate_Tall_Blue",
+            "pos": [
+                10885.30859375,
+                190.98544311523438,
+                10686.822265625
+            ],
+            "ypr": [
+                54.000553131103519,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_TK",
+            "pos": [
+                10868.3203125,
+                187.15321350097657,
+                10717.2431640625
+            ],
+            "ypr": [
+                -125.99945831298828,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_TK",
+            "pos": [
+                10867.1455078125,
+                187.15321350097657,
+                10718.8662109375
+            ],
+            "ypr": [
+                -125.99945831298828,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_TK",
+            "pos": [
+                10865.9736328125,
+                187.15321350097657,
+                10720.474609375
+            ],
+            "ypr": [
+                -125.99945831298828,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_TK",
+            "pos": [
+                10864.798828125,
+                187.15321350097657,
+                10722.0888671875
+            ],
+            "ypr": [
+                -125.99945831298828,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_TK",
+            "pos": [
+                10864.5224609375,
+                187.15321350097657,
+                10722.466796875
+            ],
+            "ypr": [
+                -125.99945831298828,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999994039535523,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_WallR_TK",
+            "pos": [
+                10862.6416015625,
+                187.85989379882813,
+                10722.09765625
+            ],
+            "ypr": [
+                -125.99918365478516,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_WallR_TK",
+            "pos": [
+                10867.392578125,
+                187.85989379882813,
+                10715.556640625
+            ],
+            "ypr": [
+                -125.99918365478516,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Wall_TK",
+            "pos": [
+                10860.3837890625,
+                190.22096252441407,
+                10710.4873046875
+            ],
+            "ypr": [
+                54.00041961669922,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Wall_TK",
+            "pos": [
+                10855.642578125,
+                190.22096252441407,
+                10717.0068359375
+            ],
+            "ypr": [
+                54.00041961669922,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10836.6513671875,
+                195.91497802734376,
+                10716.5849609375
+            ],
+            "ypr": [
+                54.000370025634769,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10846.099609375,
+                196.79042053222657,
+                10726.7998046875
+            ],
+            "ypr": [
+                -35.99985122680664,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10846.099609375,
+                192.53416442871095,
+                10726.7998046875
+            ],
+            "ypr": [
+                -35.99985122680664,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997019767761,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10849.5966796875,
+                192.3323974609375,
+                10725.0849609375
+            ],
+            "ypr": [
+                54.0002326965332,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10849.044921875,
+                192.3323974609375,
+                10725.8466796875
+            ],
+            "ypr": [
+                54.0002326965332,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997019767761,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10853.8076171875,
+                192.35585021972657,
+                10721.4931640625
+            ],
+            "ypr": [
+                54.00012969970703,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10853.337890625,
+                192.35585021972657,
+                10722.140625
+            ],
+            "ypr": [
+                54.00012969970703,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10862.1865234375,
+                192.97987365722657,
+                10712.2470703125
+            ],
+            "ypr": [
+                54.000579833984378,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10857.900390625,
+                192.97987365722657,
+                10718.146484375
+            ],
+            "ypr": [
+                54.000579833984378,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Block_TK",
+            "pos": [
+                10850.2568359375,
+                186.05209350585938,
+                10710.25
+            ],
+            "ypr": [
+                -35.99940872192383,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999986290931702,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10857.5439453125,
+                192.97987365722657,
+                10718.6328125
+            ],
+            "ypr": [
+                54.000579833984378,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10862.4208984375,
+                192.97987365722657,
+                10711.9111328125
+            ],
+            "ypr": [
+                54.000579833984378,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10864.3076171875,
+                192.36839294433595,
+                10707.017578125
+            ],
+            "ypr": [
+                54.00019836425781,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10864.6337890625,
+                192.36839294433595,
+                10706.5771484375
+            ],
+            "ypr": [
+                54.00019836425781,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Wall_IndCnc4_Desert_4",
+            "pos": [
+                10866.708984375,
+                193.03933715820313,
+                10701.525390625
+            ],
+            "ypr": [
+                54.000179290771487,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Well_Pump_Blue",
+            "pos": [
+                10858.0478515625,
+                195.39080810546876,
+                10705.1103515625
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.09999997913837433,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10872.7919921875,
+                183.0055389404297,
+                10713.2607421875
+            ],
+            "ypr": [
+                54.0002326965332,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10878.6591796875,
+                183.0055389404297,
+                10705.19140625
+            ],
+            "ypr": [
+                54.0002326965332,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997019767761,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10884.033203125,
+                183.0055389404297,
+                10697.802734375
+            ],
+            "ypr": [
+                54.0002326965332,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10867.8876953125,
+                183.0055389404297,
+                10720.01953125
+            ],
+            "ypr": [
+                54.0002326965332,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997019767761,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10875.92578125,
+                183.0055389404297,
+                10725.8603515625
+            ],
+            "ypr": [
+                54.0002326965332,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10881.7919921875,
+                183.0055389404297,
+                10717.794921875
+            ],
+            "ypr": [
+                54.0002326965332,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10887.662109375,
+                183.0055389404297,
+                10709.72265625
+            ],
+            "ypr": [
+                54.0002326965332,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10892.0048828125,
+                183.0055389404297,
+                10703.74609375
+            ],
+            "ypr": [
+                54.0002326965332,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Wall_TK",
+            "pos": [
+                10886.595703125,
+                188.98158264160157,
+                10693.2333984375
+            ],
+            "ypr": [
+                53.94977951049805,
+                -11.31486701965332,
+                -0.14665380120277406
+            ],
+            "scale": 0.9999749064445496,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Wall_TK",
+            "pos": [
+                10894.541015625,
+                187.0146942138672,
+                10699.021484375
+            ],
+            "ypr": [
+                53.94977951049805,
+                -11.31486701965332,
+                -0.14665377140045167
+            ],
+            "scale": 0.9999748468399048,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Wall_TK",
+            "pos": [
+                10900.9384765625,
+                185.4384765625,
+                10703.68359375
+            ],
+            "ypr": [
+                53.94977951049805,
+                -11.31486701965332,
+                -0.14665380120277406
+            ],
+            "scale": 0.99997478723526,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Wall_TK",
+            "pos": [
+                10906.3681640625,
+                185.46165466308595,
+                10696.2255859375
+            ],
+            "ypr": [
+                53.94977951049805,
+                -11.31486701965332,
+                -0.14665377140045167
+            ],
+            "scale": 0.9999747276306152,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Wall_TK",
+            "pos": [
+                10898.427734375,
+                187.4267120361328,
+                10690.4658203125
+            ],
+            "ypr": [
+                53.94977951049805,
+                -11.31486701965332,
+                -0.1466529369354248
+            ],
+            "scale": 0.9999746680259705,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Wall_TK",
+            "pos": [
+                10892.0185546875,
+                189.0129852294922,
+                10685.7958984375
+            ],
+            "ypr": [
+                53.94977951049805,
+                -11.31486701965332,
+                -0.14665290713310243
+            ],
+            "scale": 0.9999746084213257,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10904.9248046875,
+                181.07192993164063,
+                10700.7724609375
+            ],
+            "ypr": [
+                56.59807586669922,
+                0.07275217026472092,
+                -0.01944894716143608
+            ],
+            "scale": 0.9999338984489441,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform3_Block_TK",
+            "pos": [
+                10888.2880859375,
+                182.17478942871095,
+                10724.263671875
+            ],
+            "ypr": [
+                54.00977325439453,
+                -10.513270378112793,
+                0.023509733378887178
+            ],
+            "scale": 0.9999619722366333,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10885.3935546875,
+                187.95291137695313,
+                10693.3125
+            ],
+            "ypr": [
+                -35.99903106689453,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10891.666015625,
+                187.96368408203126,
+                10697.869140625
+            ],
+            "ypr": [
+                -35.99903106689453,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10895.3466796875,
+                187.9622039794922,
+                10700.5439453125
+            ],
+            "ypr": [
+                -35.99903106689453,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10896.064453125,
+                187.92550659179688,
+                10705.2568359375
+            ],
+            "ypr": [
+                -125.99942779541016,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999998211860657,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10891.5087890625,
+                187.92550659179688,
+                10711.5439453125
+            ],
+            "ypr": [
+                -125.99942779541016,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10888.048828125,
+                187.92550659179688,
+                10716.306640625
+            ],
+            "ypr": [
+                -125.99942779541016,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence_Gate",
+            "pos": [
+                10884.666015625,
+                188.45065307617188,
+                10721.65625
+            ],
+            "ypr": [
+                54.00042724609375,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10880.8935546875,
+                187.92550659179688,
+                10726.134765625
+            ],
+            "ypr": [
+                -125.99942779541016,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10873.8662109375,
+                187.92724609375,
+                10729.943359375
+            ],
+            "ypr": [
+                144.00086975097657,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10878.67578125,
+                187.92550659179688,
+                10729.205078125
+            ],
+            "ypr": [
+                -125.99942779541016,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10867.599609375,
+                187.92724609375,
+                10725.3896484375
+            ],
+            "ypr": [
+                144.00086975097657,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10864.34765625,
+                187.92724609375,
+                10723.025390625
+            ],
+            "ypr": [
+                144.00086975097657,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10858.40234375,
+                190.95455932617188,
+                10723.791015625
+            ],
+            "ypr": [
+                -125.9983139038086,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995827674866,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10867.70703125,
+                190.95455932617188,
+                10710.9716796875
+            ],
+            "ypr": [
+                -125.9983139038086,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10872.26171875,
+                190.95455932617188,
+                10704.7041015625
+            ],
+            "ypr": [
+                -125.9983139038086,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10876.8212890625,
+                190.95455932617188,
+                10698.431640625
+            ],
+            "ypr": [
+                -125.9983139038086,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10880.1513671875,
+                190.95455932617188,
+                10693.8505859375
+            ],
+            "ypr": [
+                -125.9983139038086,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Gate_Tall_Blue2",
+            "pos": [
+                10863.61328125,
+                189.59075927734376,
+                10717.8359375
+            ],
+            "ypr": [
+                54.00130844116211,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10859.900390625,
+                190.95455932617188,
+                10721.7421875
+            ],
+            "ypr": [
+                -125.9983139038086,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Mil_WiredFence",
+            "pos": [
+                10866.2001953125,
+                190.95455932617188,
+                10713.046875
+            ],
+            "ypr": [
+                -125.9983139038086,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999995231628418,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Gate_Tall_Blue",
+            "pos": [
+                10884.8232421875,
+                187.997314453125,
+                10721.4921875
+            ],
+            "ypr": [
+                54.00044250488281,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999998211860657,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Shed_Closed2",
+            "pos": [
+                10849.3798828125,
+                190.9927978515625,
+                10665.5849609375
+            ],
+            "ypr": [
+                144.0008544921875,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Shed_Closed2",
+            "pos": [
+                10836.0107421875,
+                190.99427795410157,
+                10670.419921875
+            ],
+            "ypr": [
+                -125.99951934814453,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Wall",
+            "pos": [
+                10885.619140625,
+                186.10304260253907,
+                10728.416015625
+            ],
+            "ypr": [
+                53.98922348022461,
+                -10.604207992553711,
+                -0.02183723635971546
+            ],
+            "scale": 0.9999817609786987,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Wall",
+            "pos": [
+                10891.3994140625,
+                186.10665893554688,
+                10720.466796875
+            ],
+            "ypr": [
+                53.98922348022461,
+                -10.604207992553711,
+                -0.02183723635971546
+            ],
+            "scale": 0.999981701374054,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_TK",
+            "pos": [
+                10866.7578125,
+                188.62168884277345,
+                10709.1953125
+            ],
+            "ypr": [
+                -35.99988555908203,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_TK",
+            "pos": [
+                10867.7001953125,
+                188.62168884277345,
+                10709.8828125
+            ],
+            "ypr": [
+                -35.99988555908203,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_TK",
+            "pos": [
+                10856.3916015625,
+                188.63697814941407,
+                10723.4443359375
+            ],
+            "ypr": [
+                144.00015258789063,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Platform1_Stairs_30_TK",
+            "pos": [
+                10857.3779296875,
+                188.63697814941407,
+                10724.1728515625
+            ],
+            "ypr": [
+                144.00015258789063,
+                0.0,
+                -0.0
+            ],
+            "scale": 0.9999996423721314,
+            "enableCEPersistency": 0,
+            "customString": ""
+        }
+    ]
+}
